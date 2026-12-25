@@ -2,7 +2,7 @@ MODEL_NAME: "llama32"
 LLM_ENDPOINT: "http://localhost:8000"
 BACKEND_ENDPOINT: ""
 
-MLFLOW_TRACKING_URI: "https://mlflow.redhat-ods-applications.svc.cluster.local:8443"
+MLFLOW_TRACKING_URI: "https://mlflow.redhat-ods-applications.svc.cluster.local:8443/mlflow"
 MLFLOW_PROMPT_NAME: "summarization"
 MLFLOW_PROMPT_VERSION: "latest"
 image:
